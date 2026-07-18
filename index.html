@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EnioMax.tech | Soluções Digitais de Alta Performance</title>
+    <!-- CSS Personalizado -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="main-header">
+        <div class="max-container">
+            <div class="header-content">
+                <a href="index.html">
+                    <img src="logo.webp" alt="EnioMax.tech" class="logo-img">
+                </a>
+                <nav class="nav-links">
+                    <a href="index.html" class="nav-link">Início</a>
+                    <a href="#sobre" class="nav-link">Nossa Missão</a>
+                    <a href="#servicos" class="nav-link">Serviços</a>
+                    <a href="#simulador" class="nav-link">Simulador IA</a>
+                    <a href="#depoimentos" class="nav-link">Depoimentos</a>
+                    <a href="#contato" class="nav-link">Contato</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="hero" class="hero">
+        <div class="max-container">
+            <div class="hero-grid">
+                <div class="hero-text-content">
+                    <div class="badge">Inovação & Performance</div>
+                    <h1 class="hero-h1">
+                        Tecnologia que posiciona sua empresa no <span class="highlight">topo do mercado</span> digital.
+                    </h1>
+                    <p class="hero-p">
+                        Desenvolvemos websites profissionais, organizamos sua presença no Google e construímos uma infraestrutura digital sólida para transformar sua empresa em referência no mercado.
+                    </p>
+                    <a href="#simulador" class="cta-button">
+                        Simule seu site agora
+                    </a>
+                </div>
+                <div class="hero-image-content">
+                    <div class="hero-img-wrapper">
+                        <img src="perfil.webp" alt="Enio - Consultor" class="hero-img">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SIMULADOR SECTION -->
+    <section id="simulador" class="section-simulador">
+        <div class="max-container">
+            <div class="section-header">
+                <h2 class="section-h2">Simulador de Site com IA</h2>
+                <p class="section-subtitle">
+                    Descreva o seu negócio e veja instantaneamente uma proposta de estrutura ideal para o seu novo site.
+                </p>
+            </div>
+
+            <div class="simulador-container">
+                <div id="simulador-form-step">
+                    <div class="simulador-input-group">
+                        <label class="simulador-label">O que sua empresa faz e qual o objetivo do site?</label>
+                        <textarea id="user-needs" class="simulador-textarea" placeholder="Ex: Sou um advogado focado em direito civil e preciso de um site para captar novos clientes e mostrar autoridade..."></textarea>
+                    </div>
+                    <button onclick="simulateSite()" class="simulador-btn">Gerar Proposta Estrutural</button>
+                </div>
+
+                <!-- Loading State -->
+                <div id="loading" class="loading-spinner">
+                    <div class="spinner"></div>
+                    <p class="text-muted">Nossa IA está analisando seu negócio e desenhando a melhor estrutura...</p>
+                </div>
+
+                <!-- Result State -->
+                <div id="result" class="simulador-result">
+                    <div class="preview-card">
+                        <span class="preview-tag">ESTRUTURA SUGERIDA</span>
+                        <h3 id="res-title" class="preview-title">Título do seu site</h3>
+                        <p id="res-desc" class="service-p">Descrição estratégica gerada pela IA para o seu negócio.</p>
+                        
+                        <div class="preview-features">
+                            <div class="feature-item">✅ <span id="feat-1">Página de Conversão</span></div>
+                            <div class="feature-item">✅ <span id="feat-2">Otimização SEO Local</span></div>
+                            <div class="feature-item">✅ <span id="feat-3">Integração WhatsApp</span></div>
+                            <div class="feature-item">✅ <span id="feat-4">Design Responsivo</span></div>
+                        </div>
+                    </div>
+
+                    <div class="section-header" style="margin-bottom: 2rem; text-align: left;">
+                        <h3 class="service-h3">Gostou da proposta?</h3>
+                        <p class="service-p">Deixe seus dados abaixo para transformarmos essa simulação em um site real para você.</p>
+                    </div>
+
+                    <form class="lead-form" onsubmit="handleLead(event)">
+                        <input type="text" placeholder="Seu Nome" class="lead-input" required>
+                        <input type="tel" placeholder="Seu WhatsApp" class="lead-input" required>
+                        <button type="submit" class="lead-btn">Enviar para o Enio e Iniciar Projeto</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOBRE SECTION -->
+    <section id="sobre" class="section-sobre">
+        <div class="sobre-container">
+            <h2 class="sobre-h2">Sobre a EnioMax.tech</h2>
+            <div class="sobre-text">
+                <p class="sobre-p">
+                    Na EnioMax.tech desenvolvemos soluções digitais que unem tecnologia, automação e estratégia para gerar crescimento sustentável para empresas e startups.
+                </p>
+                <p class="sobre-p">
+                    Nosso trabalho vai além da criação de websites. Estruturamos a presença digital dos nossos clientes, desenvolvemos sistemas sob medida e organizamos a infraestrutura tecnológica para que cada negócio conquiste mais eficiência.
+                </p>
+            </div>
+            <div class="sobre-card">
+                <p style="color: #334155; font-style: italic;">
+                    <strong>Nosso Compromisso:</strong> Entregar soluções sob medida, com foco em qualidade, desempenho e resultados reais para cada cliente.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVIÇOS SECTION -->
+    <section id="servicos" class="section-services">
+        <div class="max-container">
+            <div class="section-header">
+                <h2 class="section-h2">O que construímos para você</h2>
+                <p class="section-subtitle">
+                    Soluções digitais desenvolvidas para fortalecer sua presença online, automatizar processos e impulsionar o crescimento do seu negócio.
+                </p>
+            </div>
+
+            <div class="services-grid">
+                
+                <!-- CARD 1 -->
+                <div class="service-card">
+                    <div class="icon-box">🌐</div>
+                    <h3 class="service-h3">Website Profissional</h3>
+                    <p class="service-p">
+                        Sites modernos, rápidos e preparados para transmitir credibilidade e converter visitantes em clientes, utilizando as tecnologias mais atuais do mercado.
+                    </p>
+                </div>
+
+                <!-- CARD 2 -->
+                <div class="service-card">
+                    <div class="icon-box">📍</div>
+                    <h3 class="service-h3">Presença no Google</h3>
+                    <p class="service-p">
+                        Configuração e otimização estratégica do Perfil da Empresa no Google (GMN) para garantir que seus clientes te encontrem no momento certo.
+                    </p>
+                </div>
+
+                <!-- CARD 3 -->
+                <div class="service-card">
+                    <div class="icon-box">⚙️</div>
+                    <h3 class="service-h3">Automação Inteligente</h3>
+                    <p class="service-p">
+                        Elimine tarefas repetitivas e erros humanos. Criamos fluxos de trabalho inteligentes que trabalham por você 24 horas por dia.
+                    </p>
+                </div>
+
+                <!-- CARD 4 -->
+                <div class="service-card">
+                    <div class="icon-box">💻</div>
+                    <h3 class="service-h3">Sistemas Personalizados</h3>
+                    <p class="service-p">
+                        Desenvolvimento de ferramentas exclusivas e dashboards de dados que resolvem problemas específicos do seu modelo de negócio.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- DEPOIMENTOS SECTION -->
+    <section id="depoimentos" class="section-testimonials">
+        <div class="max-container">
+            <div class="section-header">
+                <h2 class="section-h2">O que dizem nossos clientes</h2>
+                <p class="section-subtitle">
+                    A confiança de quem já transformou sua presença digital conosco.
+                </p>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <p class="testimonial-content">
+                        O novo website superou todas as expectativas. A velocidade e o design profissional trouxeram uma credibilidade imediata para nossa marca.
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" style="background-color: #e2e8f0; display: flex; align-items: center; justify-content: center; font-weight: bold; color: #64748b;">RC</div>
+                        <div class="author-info">
+                            <h4>Ricardo Costa</h4>
+                            <p>CEO, TechInova</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <p class="testimonial-content">
+                        A automação de processos economizou horas da nossa equipe semanalmente. Foi o melhor investimento que fizemos este ano.
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" style="background-color: #e2e8f0; display: flex; align-items: center; justify-content: center; font-weight: bold; color: #64748b;">MA</div>
+                        <div class="author-info">
+                            <h4>Mariana Almeida</h4>
+                            <p>Diretora de Ops, LogiCore</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <p class="testimonial-content">
+                        Nossa visibilidade no Google aumentou drasticamente. Começamos a receber leads qualificados logo na primeira semana após a otimização.
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" style="background-color: #e2e8f0; display: flex; align-items: center; justify-content: center; font-weight: bold; color: #64748b;">JP</div>
+                        <div class="author-info">
+                            <h4>João Pedro</h4>
+                            <p>Fundador, SolarGreen</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER / CONTATO -->
+    <footer id="contato" class="footer">
+        <div class="max-container footer-content">
+            <h2 class="footer-h2">Vamos iniciar seu próximo projeto?</h2>
+            <p class="footer-p">
+                Estamos prontos para transformar suas ideias em soluções digitais de alta performance. Escolha o melhor canal para conversarmos.
+            </p>
+            
+            <a href="https://wa.me/SEU_NUMERO_AQUI" class="footer-btn" target="_blank">
+                Falar pelo WhatsApp
+            </a>
+
+            <div class="social-links">
+                <a href="#" class="social-icon" title="Instagram"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+                <a href="#" class="social-icon" title="Facebook"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
+                <a href="#" class="social-icon" title="LinkedIn"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
+                <a href="https://wa.me/SEU_NUMERO_AQUI" class="social-icon whatsapp" title="WhatsApp"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 1 1-7.6-10.6 8.38 8.38 0 0 1 3.8.9L21 3z"></path></svg></a>
+            </div>
+
+            <div class="copyright">
+                &copy; 2026 EnioMax.tech - Todos os direitos reservados.
+            </div>
+        </div>
+        <div class="bg-glow"></div>
+    </footer>
+
+    <!-- Lógica do Simulador -->
+    <script>
+        function simulateSite() {
+            const needs = document.getElementById('user-needs').value;
+            if (!needs) {
+                alert("Por favor, descreva o seu negócio para simularmos.");
+                return;
+            }
+
+            // Mostrar loading
+            document.getElementById('simulador-form-step').style.display = 'none';
+            document.getElementById('loading').style.display = 'block';
+
+            // Simular tempo de processamento da IA
+            setTimeout(() => {
+                document.getElementById('loading').style.display = 'none';
+                document.getElementById('result').style.display = 'block';
+
+                // Lógica simples de "geração" de conteúdo baseada em palavras-chave
+                const title = document.getElementById('res-title');
+                const desc = document.getElementById('res-desc');
+                
+                if (needs.toLowerCase().includes('advogado') || needs.toLowerCase().includes('direito')) {
+                    title.innerText = "Portal de Autoridade Jurídica";
+                    desc.innerText = "Uma estrutura focada em transmitir confiança, com áreas para especialidades, blog jurídico e agendamento de consultas via WhatsApp.";
+                } else if (needs.toLowerCase().includes('loja') || needs.toLowerCase().includes('vender')) {
+                    title.innerText = "E-commerce de Alta Conversão";
+                    desc.innerText = "Design focado em produtos, com checkout otimizado, catálogo dinâmico e integração com sistemas de pagamento e logística.";
+                } else {
+                    title.innerText = "Plataforma Digital Profissional";
+                    desc.innerText = "Uma landing page moderna com foco em captura de leads, apresentação de serviços e prova social para elevar seu posicionamento.";
+                }
+            }, 2500);
+        }
+
+        function handleLead(event) {
+            event.preventDefault();
+            alert("Proposta enviada com sucesso! O Enio entrará em contato em breve pelo WhatsApp.");
+            // Aqui você poderia integrar com uma API real de envio de e-mail ou WhatsApp
+        }
+    </script>
+
+</body>
+</html>
