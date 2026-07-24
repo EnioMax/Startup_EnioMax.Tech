@@ -4,20 +4,49 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>EnioMaxHub | Soluções Digitais de Alta Performance</title>
+    <meta name="description" content="A EnioMaxHub cria sites, automações com IA e sistemas sob medida para transformar a presença digital do seu negócio. Simule seu projeto gratuitamente.">
+    <meta name="author" content="EnioMaxHub">
+    <link rel="canonical" href="https://eniomax.github.io/Startup_EnioMaxHub/">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="EnioMaxHub | Soluções Digitais de Alta Performance">
+    <meta property="og:description" content="Sites, automação com IA e sistemas sob medida para acelerar o crescimento do seu negócio.">
+    <meta property="og:image" content="logo-EnioMaxHub.webp">
+    <meta property="og:locale" content="pt_BR">
+
     <!-- CSS Personalizado -->
     <link rel="stylesheet" href="style.css">
     <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "EnioMaxHub",
+      "url": "https://eniomax.github.io/Startup_EnioMaxHub/",
+      "description": "Agência de soluções digitais: sites, automação com IA e sistemas sob medida.",
+      "sameAs": ["https://github.com/EnioMax"]
+    }
+    </script>
 </head>
 <body>
 
+    <a href="#hero" class="skip-link">Pular para o conteúdo</a>
+
     <!-- HEADER -->
-    <header class="main-header">
+    <header class="main-header" id="siteHeader">
         <div class="max-container">
             <div class="header-content">
                 <a href="index.html">
                     <img src="logo-EnioMaxHub.webp" alt="EnioMaxHub" class="logo-img">
                 </a>
-                <nav class="nav-links">
+
+                <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Abrir menu de navegação">
+                    <span></span><span></span><span></span>
+                </button>
+
+                <nav class="nav-links" id="navLinks" aria-label="Navegação principal">
                     <a href="index.html" class="nav-link">Início</a>
                     <a href="#sobre" class="nav-link">Quem Somos</a>
                     <a href="#servicos" class="nav-link">Serviços</a>
@@ -323,13 +352,13 @@ Cada solução é desenvolvida para atender às necessidades específicas de cad
             <div class="testimonials-grid">
                 <div class="testimonial-card">
                     <p class="testimonial-content">
-                        O novo website superou todas as expectativas. A velocidade e o design profissional trouxeram uma credibilidade imediata para nossa marca.
+                        Trabalhar com o Enio fez toda diferença. Ele criou uma calculadora de juros abusivos pro meu site, e o resultado surpreendeu: os clientes que usavam a ferramenta já chegavam demonstrando interesse real no meu serviço, muito antes de qualquer contato. Recomendo, pois presta um ótimo serviço e mantém um ótimo relacionamento com o cliente.
                     </p>
                     <div class="testimonial-author">
-                        <div class="author-avatar" style="background-color: #e2e8f0; display: flex; align-items: center; justify-content: center; font-weight: bold; color: #64748b;">RC</div>
+                        <div class="author-avatar" style="background-color: #e2e8f0; display: flex; align-items: center; justify-content: center; font-weight: bold; color: #64748b;">IR</div>
                         <div class="author-info">
-                            <h4>Ricardo Costa</h4>
-                            <p>CEO, TechInova</p>
+                            <h4><a href="https://www.isaiasrufino.adv.br/" target="_blank" rel="noopener" style="color: inherit; text-decoration: none;">Dr. Isaías Rufino Advogados & Associados</a></h4>
+                            <p>Advogado</p>
                         </div>
                     </div>
                 </div>
@@ -362,7 +391,6 @@ Cada solução é desenvolvida para atender às necessidades específicas de cad
             </div>
         </div>
     </section>
-
     <!-- FOOTER / CONTATO -->
     <footer id="contato" class="footer">
         <div class="max-container footer-content">
@@ -402,48 +430,7 @@ Cada solução é desenvolvida para atender às necessidades específicas de cad
         <div class="bg-glow"></div>
     </footer>
 
-    <!-- Lógica do Simulador -->
-    <script>
-        function simulateSite() {
-            const needs = document.getElementById('user-needs').value;
-            if (!needs) {
-                alert("Por favor, descreva o seu negócio para simularmos.");
-                return;
-            }
-
-            // Mostrar loading
-            document.getElementById('simulador-form-step').style.display = 'none';
-            document.getElementById('loading').style.display = 'block';
-
-            // Simular tempo de processamento da IA
-            setTimeout(() => {
-                document.getElementById('loading').style.display = 'none';
-                document.getElementById('result').style.display = 'block';
-
-                // Lógica simples de "geração" de conteúdo baseada em palavras-chave
-                const title = document.getElementById('res-title');
-                const desc = document.getElementById('res-desc');
-                
-                if (needs.toLowerCase().includes('advogado') || needs.toLowerCase().includes('direito')) {
-                    title.innerText = "Portal de Autoridade Jurídica";
-                    desc.innerText = "Uma estrutura focada em transmitir confiança, com áreas para especialidades, blog jurídico e agendamento de consultas via WhatsApp.";
-                } else if (needs.toLowerCase().includes('loja') || needs.toLowerCase().includes('vender')) {
-                    title.innerText = "E-commerce de Alta Conversão";
-                    desc.innerText = "Design focado em produtos, com checkout otimizado, catálogo dinâmico e integração com sistemas de pagamento e logística.";
-                } else {
-                    title.innerText = "Plataforma Digital Profissional";
-                    desc.innerText = "Uma landing page moderna com foco em captura de leads, apresentação de serviços e prova social para elevar seu posicionamento.";
-                }
-            }, 2500);
-        }
-
-        function handleLead(event) {
-            event.preventDefault();
-            alert("Proposta enviada com sucesso! O Enio entrará em contato em breve pelo WhatsApp.");
-            // Aqui você poderia integrar com uma API real de envio de e-mail ou WhatsApp
-        }
-        lucide.createIcons();
-    </script>
+    <script src="script.js" defer></script>
 
 </body>
 </html>
